@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isha-the-internets-secret-room.vercel.app/sitemap.xml
